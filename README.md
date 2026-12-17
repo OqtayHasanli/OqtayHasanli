@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Oqtay</h1>
 <h3 align="center">A frontend developer from Azerbaijan</h3>
 
-- 🌱 I’m currently learning **Code academy**
+- 🌱 I am currently studying at**Code academy**
 
-- 📫 How to reach me **okyhasanli@gmail.com**
+- 📫 How to reach me **oqtayhsnli0"gmail.com**
 
 <p align="left">
 </p>
